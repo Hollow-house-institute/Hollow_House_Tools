@@ -1,3 +1,5 @@
+[![Governed by Hollow House Institute](https://img.shields.io/badge/Governed%20by-Hollow%20House%20Institute-black?style=flat-square)](https://github.com/hollowhouseinstitute/Hollow_House_Institute)
+
 # 🛠️ Hollow House Tools  
 **A modular toolkit for relational AI research, nervous-system mapping, cognitive pattern analysis, and codex-driven data workflows.**
 

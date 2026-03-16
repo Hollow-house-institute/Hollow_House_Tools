@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: Hollow House Tools
+authors:
+  - family-names: Adams
+    given-names: Amy Pierce
+    affiliation: Hollow House Institute
+message: If you use these tools in research or governance workflows, please cite this repository.
+repository-code: https://github.com/hhidatasettechs-oss/Hollow_House_Tools
+license: HHI-LUL-01
+keywords:
+  - ai-governance
+  - governance-tools
+  - ai-audit
+  - behavioral-ai-governance
+version: 1.0.0

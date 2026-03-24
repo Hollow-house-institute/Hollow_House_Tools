@@ -1,0 +1,9 @@
+name: governance-check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - run: bash tools/validate_terms.sh
+      - run: bash tools/governance_gate.sh

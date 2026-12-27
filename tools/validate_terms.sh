@@ -1,4 +1,6 @@
-#!/data/data/com.termux/files/usr/bin/bash
+#!/usr/bin/env bash
+
+set -euo pipefail
 
 grep -R "Decision Boundary\|Authority\|Governance" . >/dev/null || {
   echo "FAIL: Missing canonical structure"
